@@ -1,0 +1,62 @@
+# .gitignore
+# ============================================
+# Archivos de datos generados (pesados y binarios)
+# ============================================
+data/*.tif
+data/*.stl
+data/*.3mf
+data/*.gcode
+data/*.png
+data/*.jpg
+
+# Mantener la carpeta 'data' en el repo aunque esté vacía
+!data/.gitkeep
+
+# ============================================
+# Entornos virtuales de Python
+# ============================================
+venv/
+env/
+.venv/
+ENV/
+*.egg-info/
+
+# ============================================
+# Caché de Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ============================================
+# Archivos del sistema operativo
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# IDEs y editores
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# Archivos de configuración con secretos
+# ============================================
+# Si creas un archivo '.env' para guardar tu API_KEY, NO lo subas
+.env
+*.env
+secrets.json
+
+# ============================================
+# Archivos temporales de OpenSCAD
+# ============================================
+*.csg
+*.echotest
